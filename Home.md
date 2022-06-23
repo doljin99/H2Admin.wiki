@@ -5,9 +5,12 @@ Welcome to the H2Admin wiki!
 **목표**  
 >IoT, Home, Edge 컴퓨팅 환경에서 발생하는 많은 양의 데이터를 안정적이고, 신뢰성 높으며, 관리가 용이하며, 효율적인 데이터 허브 구축을 도와주는 시스템을, 경량이지만 사용이 편하고, 성능이 뛰어난 [H2 데이터베이스]와 범용성이 높은 개발 언어인 Java 관련 기술을 이용하여 개발한다.
 
-**개발 환경  
+**개발 환경**  
 >O/S: Windows 10 pro  
+개발 언어: Java  
+IDE: [Netbeans]
 JDK는 [Adoptium OpenJDK]를 사용합니다.
 
 [H2 데이터베이스]:http://www.h2database.com/html/main.html
 [Adoptium OpenJDK]:https://adoptium.net/temurin/releases/?version=11
+[Netbeans]:https://netbeans.apache.org/
