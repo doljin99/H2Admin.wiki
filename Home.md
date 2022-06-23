@@ -8,7 +8,7 @@ Welcome to the H2Admin wiki!
 **개발 환경**  
 >O/S: Windows 10 pro  
 개발 언어: Java  
-IDE: [Netbeans]
+IDE: [Netbeans]  
 JDK는 [Adoptium OpenJDK]를 사용합니다.
 
 [H2 데이터베이스]:http://www.h2database.com/html/main.html
