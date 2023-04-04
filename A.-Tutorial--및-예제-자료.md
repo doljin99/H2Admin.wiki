@@ -1,7 +1,8 @@
-## [H2 Admin Pro **튜토리얼** version 1.0.0 pdf 파일](https://github.com/doljin99/H2Admin/files/9667094/H2.Admin.Pro.Tutoriav1-0-0.pdf)  
+## H2 Admin Pro 튜토리얼  
 
-[H2 Admin Pro **튜토리얼** version 0.9.0 pdf 파일](https://github.com/doljin99/H2Admin/files/9415792/H2.Admin.Pro.Tutoriav0-9-0.pdf)
-
+[H2 Admin Pro Tutorial v2-0-0.pdf](https://github.com/doljin99/H2Admin/files/11144988/H2.Admin.Pro.Tutoriav2-0-0.pdf)  
+[H2 Admin Pro **튜토리얼** version 1.0.0 pdf 파일](https://github.com/doljin99/H2Admin/files/9667094/H2.Admin.Pro.Tutoriav1-0-0.pdf)  
+[H2 Admin Pro **튜토리얼** version 0.9.0 pdf 파일](https://github.com/doljin99/H2Admin/files/9415792/H2.Admin.Pro.Tutoriav0-9-0.pdf)  
 
 ## [**튜토리얼 자료 모음** h2tutorial-v0.7-all-in-one.zip](https://github.com/doljin99/H2Admin/files/9107000/h2tutorial-v0.7-all-in-one.zip)
 
